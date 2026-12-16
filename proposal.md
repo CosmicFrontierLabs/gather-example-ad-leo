@@ -28,6 +28,10 @@ For each event fit the continuum-subtracted Mg II and continuum excesses jointly
 
 If no events pass selection, publish recovery efficiency versus flare fluence and the useful exposure. With zero detections, an approximate 95% upper rate for a specified detectable flare class is $3/T_{\rm eff}$, where effective exposure includes its detection efficiency. Release the band definitions, time-tagged light curves, masks, and injection scripts so a second group can reproduce both detections and limits.
 
+## Sky position
+
+The map marks AD Leonis at ICRS right ascension 154.901170° and declination +19.870003° (catalog position at epoch J2000.0). Propagate the proper motion to the observing epoch for acquisition. [SIMBAD catalog position](https://simbad.cds.unistra.fr/simbad/sim-id?Ident=AD+Leo)
+
 ## Scientific starting points
 
 - [Hawley & Pettersen, the 1985 AD Leo flare](https://ui.adsabs.harvard.edu/abs/1991ApJ...378..725H/abstract)

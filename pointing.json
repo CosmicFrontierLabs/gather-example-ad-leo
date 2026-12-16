@@ -1,0 +1,10 @@
+{
+  "frame": "ICRS",
+  "targets": [
+    {
+      "name": "AD Leonis",
+      "ra_deg": 154.90117,
+      "dec_deg": 19.870003
+    }
+  ]
+}
